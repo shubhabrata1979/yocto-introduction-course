@@ -1,5 +1,5 @@
 # Compiler
-CC = aarch64--glibc--stable-2026.08-1/bin/aarch64-buildroot-linux-gnu-gcc
+CC = aarch64--glibc--stable-2026.08-1/bin/aarch64-linux-gcc
 
 # Compiler flags
 CFLAGS = -g -Wall -fPIC
