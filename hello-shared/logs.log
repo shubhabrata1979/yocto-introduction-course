@@ -1,0 +1,223 @@
+file main
+main: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, for GNU/Linux 3.7.0, with debug_info, not stripped
+aarch64--glibc--stable-2026.08-1/bin/aarch64-buildroot-linux-gnu-objdump -d main
+
+Dynamic section at offset 0xd80 contains 29 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libmessage.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0x5d0
+ 0x000000000000000d (FINI)               0x7ac
+ 0x0000000000000019 (INIT_ARRAY)         0x1d70
+ 0x000000000000001b (INIT_ARRAYSZ)       8 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x1d78
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x0000000000000004 (HASH)               0x258
+ 0x000000006ffffef5 (GNU_HASH)           0x298
+ 0x0000000000000005 (STRTAB)             0x3a8
+ 0x0000000000000006 (SYMTAB)             0x2b8
+ 0x000000000000000a (STRSZ)              169 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000015 (DEBUG)              0x0
+ 0x0000000000000003 (PLTGOT)             0x1f90
+ 0x0000000000000002 (PLTRELSZ)           120 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x558
+ 0x0000000000000007 (RELA)               0x498
+ 0x0000000000000008 (RELASZ)             192 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE
+ 0x000000006ffffffe (VERNEED)            0x468
+ 0x000000006fffffff (VERNEEDNUM)         1
+ 0x000000006ffffff0 (VERSYM)             0x452
+ 0x000000006ffffff9 (RELACOUNT)          4
+ 0x0000000000000000 (NULL)               0x0
+aarch64--glibc--stable-2026.08-1/bin/aarch64-buildroot-linux-gnu-objdump -d main
+
+main:     file format elf64-littleaarch64
+
+
+Disassembly of section .init:
+
+00000000000005d0 <_init>:
+ 5d0:	d503233f 	paciasp
+ 5d4:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+ 5d8:	910003fd 	mov	x29, sp
+ 5dc:	94000036 	bl	6b4 <call_weak_fn>
+ 5e0:	a8c17bfd 	ldp	x29, x30, [sp], #16
+ 5e4:	d50323bf 	autiasp
+ 5e8:	d65f03c0 	ret
+
+Disassembly of section .plt:
+
+00000000000005f0 <.plt>:
+ 5f0:	a9bf7bf0 	stp	x16, x30, [sp, #-16]!
+ 5f4:	b0000010 	adrp	x16, 1000 <__abi_tag+0x74c>
+ 5f8:	f947d211 	ldr	x17, [x16, #4000]
+ 5fc:	913e8210 	add	x16, x16, #0xfa0
+ 600:	d61f0220 	br	x17
+ 604:	d503201f 	nop
+ 608:	d503201f 	nop
+ 60c:	d503201f 	nop
+
+0000000000000610 <__libc_start_main@plt>:
+ 610:	b0000010 	adrp	x16, 1000 <__abi_tag+0x74c>
+ 614:	f947d611 	ldr	x17, [x16, #4008]
+ 618:	913ea210 	add	x16, x16, #0xfa8
+ 61c:	d61f0220 	br	x17
+
+0000000000000620 <__cxa_finalize@plt>:
+ 620:	b0000010 	adrp	x16, 1000 <__abi_tag+0x74c>
+ 624:	f947da11 	ldr	x17, [x16, #4016]
+ 628:	913ec210 	add	x16, x16, #0xfb0
+ 62c:	d61f0220 	br	x17
+
+0000000000000630 <print_message@plt>:
+ 630:	b0000010 	adrp	x16, 1000 <__abi_tag+0x74c>
+ 634:	f947de11 	ldr	x17, [x16, #4024]
+ 638:	913ee210 	add	x16, x16, #0xfb8
+ 63c:	d61f0220 	br	x17
+
+0000000000000640 <__gmon_start__@plt>:
+ 640:	b0000010 	adrp	x16, 1000 <__abi_tag+0x74c>
+ 644:	f947e211 	ldr	x17, [x16, #4032]
+ 648:	913f0210 	add	x16, x16, #0xfc0
+ 64c:	d61f0220 	br	x17
+
+0000000000000650 <abort@plt>:
+ 650:	b0000010 	adrp	x16, 1000 <__abi_tag+0x74c>
+ 654:	f947e611 	ldr	x17, [x16, #4040]
+ 658:	913f2210 	add	x16, x16, #0xfc8
+ 65c:	d61f0220 	br	x17
+
+Disassembly of section .text:
+
+0000000000000680 <_start>:
+ 680:	d503245f 	bti	c
+ 684:	d280001d 	mov	x29, #0x0                   	// #0
+ 688:	d280001e 	mov	x30, #0x0                   	// #0
+ 68c:	aa0003e5 	mov	x5, x0
+ 690:	f94003e1 	ldr	x1, [sp]
+ 694:	910023e2 	add	x2, sp, #0x8
+ 698:	910003e6 	mov	x6, sp
+ 69c:	b0000000 	adrp	x0, 1000 <__abi_tag+0x74c>
+ 6a0:	f947f800 	ldr	x0, [x0, #4080]
+ 6a4:	d2800003 	mov	x3, #0x0                   	// #0
+ 6a8:	d2800004 	mov	x4, #0x0                   	// #0
+ 6ac:	97ffffd9 	bl	610 <__libc_start_main@plt>
+ 6b0:	97ffffe8 	bl	650 <abort@plt>
+
+00000000000006b4 <call_weak_fn>:
+ 6b4:	b0000000 	adrp	x0, 1000 <__abi_tag+0x74c>
+ 6b8:	f947f400 	ldr	x0, [x0, #4072]
+ 6bc:	b4000040 	cbz	x0, 6c4 <call_weak_fn+0x10>
+ 6c0:	17ffffe0 	b	640 <__gmon_start__@plt>
+ 6c4:	d65f03c0 	ret
+ 6c8:	d503201f 	nop
+ 6cc:	d503201f 	nop
+
+00000000000006d0 <deregister_tm_clones>:
+ 6d0:	d0000000 	adrp	x0, 2000 <__data_start>
+ 6d4:	91004000 	add	x0, x0, #0x10
+ 6d8:	d0000001 	adrp	x1, 2000 <__data_start>
+ 6dc:	91004021 	add	x1, x1, #0x10
+ 6e0:	eb00003f 	cmp	x1, x0
+ 6e4:	540000c0 	b.eq	6fc <deregister_tm_clones+0x2c>  // b.none
+ 6e8:	b0000001 	adrp	x1, 1000 <__abi_tag+0x74c>
+ 6ec:	f947ec21 	ldr	x1, [x1, #4056]
+ 6f0:	b4000061 	cbz	x1, 6fc <deregister_tm_clones+0x2c>
+ 6f4:	aa0103f0 	mov	x16, x1
+ 6f8:	d61f0200 	br	x16
+ 6fc:	d65f03c0 	ret
+
+0000000000000700 <register_tm_clones>:
+ 700:	d0000000 	adrp	x0, 2000 <__data_start>
+ 704:	91004000 	add	x0, x0, #0x10
+ 708:	d0000001 	adrp	x1, 2000 <__data_start>
+ 70c:	91004021 	add	x1, x1, #0x10
+ 710:	cb000021 	sub	x1, x1, x0
+ 714:	d37ffc22 	lsr	x2, x1, #63
+ 718:	8b810c41 	add	x1, x2, x1, asr #3
+ 71c:	9341fc21 	asr	x1, x1, #1
+ 720:	b40000c1 	cbz	x1, 738 <register_tm_clones+0x38>
+ 724:	b0000002 	adrp	x2, 1000 <__abi_tag+0x74c>
+ 728:	f947fc42 	ldr	x2, [x2, #4088]
+ 72c:	b4000062 	cbz	x2, 738 <register_tm_clones+0x38>
+ 730:	aa0203f0 	mov	x16, x2
+ 734:	d61f0200 	br	x16
+ 738:	d65f03c0 	ret
+ 73c:	d503201f 	nop
+
+0000000000000740 <__do_global_dtors_aux>:
+ 740:	a9be7bfd 	stp	x29, x30, [sp, #-32]!
+ 744:	910003fd 	mov	x29, sp
+ 748:	f9000bf3 	str	x19, [sp, #16]
+ 74c:	d0000013 	adrp	x19, 2000 <__data_start>
+ 750:	39404260 	ldrb	w0, [x19, #16]
+ 754:	37000140 	tbnz	w0, #0, 77c <__do_global_dtors_aux+0x3c>
+ 758:	b0000000 	adrp	x0, 1000 <__abi_tag+0x74c>
+ 75c:	f947f000 	ldr	x0, [x0, #4064]
+ 760:	b4000080 	cbz	x0, 770 <__do_global_dtors_aux+0x30>
+ 764:	d0000000 	adrp	x0, 2000 <__data_start>
+ 768:	f9400400 	ldr	x0, [x0, #8]
+ 76c:	97ffffad 	bl	620 <__cxa_finalize@plt>
+ 770:	97ffffd8 	bl	6d0 <deregister_tm_clones>
+ 774:	52800020 	mov	w0, #0x1                   	// #1
+ 778:	39004260 	strb	w0, [x19, #16]
+ 77c:	f9400bf3 	ldr	x19, [sp, #16]
+ 780:	a8c27bfd 	ldp	x29, x30, [sp], #32
+ 784:	d65f03c0 	ret
+ 788:	d503201f 	nop
+ 78c:	d503201f 	nop
+
+0000000000000790 <frame_dummy>:
+ 790:	17ffffdc 	b	700 <register_tm_clones>
+
+0000000000000794 <main>:
+ 794:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+ 798:	910003fd 	mov	x29, sp
+ 79c:	97ffffa5 	bl	630 <print_message@plt>
+ 7a0:	52800000 	mov	w0, #0x0                   	// #0
+ 7a4:	a8c17bfd 	ldp	x29, x30, [sp], #16
+ 7a8:	d65f03c0 	ret
+
+Disassembly of section .fini:
+
+00000000000007ac <_fini>:
+ 7ac:	d503233f 	paciasp
+ 7b0:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+ 7b4:	910003fd 	mov	x29, sp
+ 7b8:	a8c17bfd 	ldp	x29, x30, [sp], #16
+ 7bc:	d50323bf 	autiasp
+ 7c0:	d65f03c0 	ret
+aarch64--glibc--stable-2026.08-1/bin/aarch64-buildroot-linux-gnu-objdump -T main libmessage.so
+
+main:     file format elf64-littleaarch64
+
+DYNAMIC SYMBOL TABLE:
+00000000000005d0 l    d  .init	0000000000000000              .init
+0000000000002000 l    d  .data	0000000000000000              .data
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.34) __libc_start_main
+0000000000000000  w   D  *UND*	0000000000000000  Base        _ITM_deregisterTMCloneTable
+0000000000000000  w   DF *UND*	0000000000000000 (GLIBC_2.17) __cxa_finalize
+0000000000000000      DF *UND*	0000000000000000  Base        print_message
+0000000000000000  w   D  *UND*	0000000000000000  Base        __gmon_start__
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.17) abort
+0000000000000000  w   D  *UND*	0000000000000000  Base        _ITM_registerTMCloneTable
+
+
+
+libmessage.so:     file format elf64-littleaarch64
+
+DYNAMIC SYMBOL TABLE:
+0000000000000468 l    d  .init	0000000000000000              .init
+0000000000002000 l    d  .data	0000000000000000              .data
+0000000000000000  w   D  *UND*	0000000000000000  Base        _ITM_deregisterTMCloneTable
+0000000000000000  w   DF *UND*	0000000000000000 (GLIBC_2.17) __cxa_finalize
+0000000000000000  w   D  *UND*	0000000000000000  Base        __gmon_start__
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.17) puts
+0000000000000000  w   D  *UND*	0000000000000000  Base        _ITM_registerTMCloneTable
+00000000000005c4 g    DF .text	0000000000000020  Base        print_message
+
+
