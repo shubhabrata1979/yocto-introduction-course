@@ -1,0 +1,2 @@
+add-auto-load-safe-path /builds/buildroot.org/toolchains-builder/build/armv7-eabihf--glibc--stable-2026.08-1/arm-buildroot-linux-gnueabihf/sysroot
+set sysroot /builds/buildroot.org/toolchains-builder/build/armv7-eabihf--glibc--stable-2026.08-1/arm-buildroot-linux-gnueabihf/sysroot
